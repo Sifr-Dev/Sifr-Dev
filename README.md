@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/Sifr-Dev/Sifr-Dev/main/.github/banner.png" width="100%" alt="SIFR / صفر — Mohamed Abdullah Salahy (@Sifr-Dev)">
+<img src="https://raw.githubusercontent.com/Sifr-Dev/Sifr-Dev/main/.github/banner.png" width="100%" alt="SIFR / صفر — Mohamed Abdullah Salahi (@Sifr-Dev)">
 
-# Mohamed Abdullah Salahy / Salahi (`Sifr-Dev`)
+# Mohamed Abdullah Salahi / Salahi (`Sifr-Dev`)
 
 First-principles systems, polyglot SDKs, and AI infrastructure — drafted from (0, 0, 0).
 
